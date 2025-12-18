@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zen-bg: #eef2f6;
+  --color-zen-card: #f8f9fa;
+  --color-zen-text: #2d3436;
+  --color-zen-muted: #636e72;
+  --color-zen-red: #d63031;
+
+  /* Font Family */
+  --font-sans: "Inter", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+}
+
+/* Force React Flow nodes to allow overflow for the pulse effect */
+.react-flow__node {
+  overflow: visible !important;
+}
+
+@keyframes zen-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(3);
+    /* Huge 3x expansion */
+    opacity: 0;
+  }
+}
+
+.animate-zen-pulse {
+  animation: zen-pulse 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.delay-500 {
+  animation-delay: 0.5s;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--color-zen-bg);
+  color: var(--color-zen-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Watermark (using standard CSS + Tailwind @apply equivalent if needed, but standard CSS is fine here) */
+.watermark {
+  position: fixed;
+  top: -5%;
+  left: -5%;
+  font-size: 25vw;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.03);
+  z-index: 0;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  letter-spacing: -10px;
+}
