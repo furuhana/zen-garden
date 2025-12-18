@@ -130,7 +130,7 @@ export default function MindMapView() {
         }
     }, [setEditingId, rfInstance]);
 
-    const onNodeDoubleClick = useCallback((_: any, node: any) => {
+    const onNodeDoubleClick = useCallback(() => {
         // Double Click not needed for now
     }, []);
 
