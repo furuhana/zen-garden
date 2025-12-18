@@ -1,7 +1,6 @@
 import { useZenStore } from '../../store/useZenStore.ts';
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
-import clsx from 'clsx';
 
 function Card({ data }: { data: any }) {
     const [isFlipped, setFlipped] = useState(false);

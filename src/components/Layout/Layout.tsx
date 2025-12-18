@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { useZenStore } from '../../store/useZenStore.ts';
-import { LayoutGrid, Network, Plus, Download } from 'lucide-react';
+import { LayoutGrid, Network, Download } from 'lucide-react';
 
 export default function Layout({ children }: { children: React.ReactNode }) {
     const { mode, setMode } = useZenStore();

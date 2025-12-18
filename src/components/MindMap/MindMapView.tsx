@@ -33,10 +33,9 @@ export default function MindMapView() {
         return () => window.removeEventListener('keydown', handleKeyDown);
     }, [undo]);
 
-    // Handle Deletion from React Flow (Backspace / Delete key)
     const onNodesDelete = useCallback((deletedNodes: any[]) => {
-        deletedNodes.forEach(node => {
-            deleteCard(node.id);
+        deletedNodes.forEach(n => {
+            deleteCard(n.id);
         });
     }, [deleteCard]);
 
@@ -186,7 +185,7 @@ export default function MindMapView() {
             term_en: '',
             def: '',
             decode: '',
-            layer: '00 / INBOX',
+            layer: '00 / INBOX' as const,
             x,
             y,
             links: []
